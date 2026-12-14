@@ -1,3 +1,11 @@
+# v4.4.2
+## 12/14/2026
+
+1. [](#bugfix)
+   * Fixed boolean toggle validation in theme and page blueprints, preventing Admin2 from clearing enabled options ([#87](https://github.com/pmoreno-rodriguez/grav-theme-editorial/issues/87)). Thanks to [Philippe-Crest](https://github.com/Philippe-Crest).
+   * Fixed modular page title fallback and social icon alignment in the header.
+   * Removed the duplicate homepage heading while preserving the page title heading.
+
 # v4.4.1
 ## 09/18/2026
 

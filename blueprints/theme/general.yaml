@@ -46,6 +46,8 @@ form:
       options:
         1: PLUGIN_ADMIN.ENABLED
         0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
     
     custom_js:
       type: toggle
@@ -56,6 +58,8 @@ form:
       options:
         1: PLUGIN_ADMIN.ENABLED
         0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
     
     copyright.text:
       type: textarea

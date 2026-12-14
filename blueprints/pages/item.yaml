@@ -25,6 +25,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.summary.format:
               type: select
               toggleable: true
@@ -60,6 +62,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.shareicons.twitter:
               type: toggle
               toggleable: true
@@ -68,6 +72,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.shareicons.whatsapp:
               type: toggle
               toggleable: true
@@ -76,6 +82,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.shareicons.telegram:
               type: toggle
               toggleable: true
@@ -84,6 +92,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
         seo:
           type: tab
           title: EDITORIAL.ADMIN.DEFAULT_SEO_TAB

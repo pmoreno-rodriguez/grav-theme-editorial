@@ -1,6 +1,7 @@
 {% extends 'partials/base.html.twig' %}
 
 {% set show_onpage_menu = header_var('onpage_menu')|defined(false) %}
+{% set show_title = page.header.show_title is defined ? page.header.show_title : false %}
 
 {% block bottom %}
     {{ parent() }}

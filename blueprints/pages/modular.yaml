@@ -26,6 +26,20 @@ form:
               options:
                 1: PLUGIN_ADMIN.YES
                 0: PLUGIN_ADMIN.NO
+              validate:
+                type: bool
+            header.show_title:
+              type: toggle
+              style: vertical
+              label: EDITORIAL.ADMIN.DEFAULT_SHOW_TITLE
+              help: EDITORIAL.ADMIN.DEFAULT_SHOW_TITLE_HELP
+              default: 0
+              highlight: 0
+              options:
+                1: PLUGIN_ADMIN.YES
+                0: PLUGIN_ADMIN.NO
+              validate:
+                type: bool
             header.content.items:
               type: text
               label: PLUGIN_ADMIN.ITEMS

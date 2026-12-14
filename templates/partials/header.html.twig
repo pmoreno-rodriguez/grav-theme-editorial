@@ -9,9 +9,6 @@
         <!-- If logo is defined, include logo template here -->
         {{ include('partials/logo.html.twig') }}
     {% endif %}
-    {% if page.home() %}
-        <h1>
-    {% endif %}
     <a class="logo" {% if logo_style %}style="{{ logo_style }}"{% endif %} href="{{ base_url == '' ? '/' : base_url }}">
         <strong>
             {{ config.site.title }}
@@ -22,9 +19,6 @@
             </span>
         {% endif %}
     </a>
-    {% if page.home() %}
-        </h1>
-    {% endif %}
     {% if social %}
         <!-- If socials icons are defined, include template here -->
         {{ include('partials/social.html.twig') }}

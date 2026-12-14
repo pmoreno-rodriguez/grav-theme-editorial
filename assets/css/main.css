@@ -3800,6 +3800,7 @@ table.alt tfoot {
   text-align: right;
   -moz-flex: 0 0 auto;
   flex: 0 0 auto;
+  margin-left: auto;
 }
 
 #header .slogan {

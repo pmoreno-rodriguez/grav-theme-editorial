@@ -2,8 +2,6 @@
 namespace Grav\Theme;
 
 use Grav\Common\Theme;
-use RocketTheme\Toolbox\Event\Event;
-use Grav\Common\Page\Interfaces\PageInterface;
 
 /**
  * Editorial Theme

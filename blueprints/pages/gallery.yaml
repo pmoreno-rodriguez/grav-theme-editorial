@@ -100,6 +100,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
 
             header.autoplay_videos:
               type: toggle
@@ -110,6 +112,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.videos:
               type: list
               style: vertical
@@ -250,6 +254,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.touch_navigation:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_TOUCH_NAVIGATION
@@ -259,6 +265,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.touch_axis:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_TOUCH_AXIS
@@ -268,6 +276,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.keyboard_navigation:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_KEYBOARD
@@ -277,6 +287,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.closeOutside:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_CLOSE_OUTSIDE
@@ -286,6 +298,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.startAt:
               type: number
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_MORE_STARTAT
@@ -321,6 +335,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.zoomable:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_ZOOMABLE
@@ -330,6 +346,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.draggable:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_DRAGGABLE
@@ -339,6 +357,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.draggableX:
               type: number
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_DRAGGABLE_X
@@ -366,6 +386,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             header.preload:
               type: toggle
               label: EDITORIAL.ADMIN.GALLERY_OPTIONS_PRELOAD
@@ -375,6 +397,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED  
+              validate:
+                type: bool
         seo:
           type: tab
           title: EDITORIAL.ADMIN.DEFAULT_SEO_TAB

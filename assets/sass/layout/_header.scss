@@ -49,6 +49,7 @@
 		.icons {
 			text-align: right;
 			@include vendor.vendor('flex', '0 0 auto');
+			margin-left: auto;
 		}
 		.slogan {
 			font-family: functions.font(family-heading);

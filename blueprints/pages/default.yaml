@@ -53,6 +53,8 @@ form:
                       options:
                         1: PLUGIN_ADMIN.YES
                         0: PLUGIN_ADMIN.NO
+                      validate:
+                        type: bool
             _Content_Section:
               type: section
               underline: true
@@ -67,6 +69,8 @@ form:
               options:
                 1: PLUGIN_ADMIN.YES
                 0: PLUGIN_ADMIN.NO
+              validate:
+                type: bool
             _ContentOptions:
               type: column
               fields:

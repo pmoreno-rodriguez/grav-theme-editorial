@@ -1,3 +1,9 @@
+# v4.4.3
+## 12/20/2026
+
+1. [](#bugfix)
+   * Fixed Blog Categories sidebar widget fallback behavior when `blog-page` does not resolve to a valid route. The widget now uses the current `blog` page or the `item` parent context to keep category links and counts visible ([#82](https://github.com/pmoreno-rodriguez/grav-theme-editorial/issues/82)).
+
 # v4.4.2
 ## 12/14/2026
 

@@ -1,5 +1,12 @@
-{% if blog %}
-    {% set published_posts = blog.children.published(true) %}
+{% set categories_blog = blog %}
+{% if not categories_blog and page.template == 'blog' %}
+    {% set categories_blog = page %}
+{% elseif not categories_blog and page.template == 'item' %}
+    {% set categories_blog = page.parent %}
+{% endif %}
+
+{% if categories_blog %}
+    {% set published_posts = categories_blog.children.published(true) %}
     
     {% if published_posts|length > 0 %}
         {% set terms = [] %}
@@ -26,7 +33,7 @@
                 {% for term in terms|sort %}
                     <li>
                         <span class="archive_items">{{ catItemsCounts[term] }}</span>
-                        <a href="{{ blog.url|rtrim('/') }}/category{{ config.system.param_sep }}{{ term|e('url') }}">
+                        <a href="{{ categories_blog.url|rtrim('/') }}/category{{ config.system.param_sep }}{{ term|e('url') }}">
                             <span class="category-name">{{ term|titleize }}</span>
                         </a>
                     </li>

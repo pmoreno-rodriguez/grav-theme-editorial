@@ -196,7 +196,7 @@ sidebar_showrandom:           # Show/Hide random content button in sidebar
 ### Blog Settings
 
 ```yaml
-blog-page: '/blog'            # The route to the blog listing page, useful for a blog style layout
+blog-page: '/blog'            # The route to the blog listing page; if invalid, sidebar categories fallback to current blog/item context
 featured_tag:                 # Select category name for featured posts (configured in taxonomies)
 featured_number:              # The number of featured posts will be displayed on the left sidebar (1-5)
 featured_order:               # Sort featured posts by date, modified, publish_date, title, or folder
